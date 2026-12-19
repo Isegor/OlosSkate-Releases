@@ -9,3 +9,7 @@ Mod do Project Zomboid Build 42.23.0. Dodaje deskorolkę, graffiti, odzież OLOS
 - **Ręcznie.** Pobierz [ZIP i sumę SHA-256 z najnowszego wydania](https://github.com/Isegor/OlosSkate-Releases/releases/latest). Instrukcja znajduje się w ZIP-ie.
 
 Oba aktualizatory pobierają tę samą paczkę. Mod przyznaje XP za jazdę i triki w solo. Graffiti działa w solo i w testowym multiplayer.
+
+## Gdy po aktualizacji wraca stara wersja
+
+Sprawdź, czy w katalogu instalacji gry Steam masz drugą kopię w `ProjectZomboid/mods/OlosSkate`. Przy starcie gra może skopiować ją do profilu. Zamknij grę, przenieś starszą kopię poza oba katalogi modów jako kopię zapasową i ponownie uruchom aktualizator gracza. W menu Mody sprawdź numer wersji.
