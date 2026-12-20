@@ -1,16 +1,17 @@
 # OLOS Skate & Graffiti
 
-Mod do Project Zomboid Build 42.23.0. Jeździj na desce, składaj własny sprzęt, maluj graffiti i szukaj pięciu numerów HASZER magazin.
+Mod do Project Zomboid Build 42.23.0. Jeździj na desce, składaj własny sprzęt, maluj graffiti i szukaj magazynów Haszer i Olos Tecco.
 
-## Co nowego w wersji 0.7.0
+## Co nowego w wersji 0.8.0
 
-- **Sprzęt w świecie gry.** Szukaj desek i części w sklepach sportowych i garażach. W szkolnych szafkach możesz znaleźć części, ubrania i numery HASZER. W warsztatach znajdziesz Skate Tool i śrubki, a w bagażnikach możesz trafić na plecak lub używaną deskę. Ubrania OLOS i HASZER oraz buty pojawiają się też w sklepach.
-- **Zombie skaterzy.** Najłatwiej ich spotkać w okolicach szkół i terenów sportowych. Rozpoznasz ich po ubraniach OLOS lub HASZER. Sprawdź plecak, bo w środku mogą być części i używana deska.
-- **Skręty i hamowanie.** Blat przechyla się w stronę skrętu, a trucki skręcają w przeciwnych kierunkach. Przednia stopa zostaje na desce także podczas odpychania i hamowania.
-- **Walka na desce.** Nowe animacje zamachu jedną ręką i oburącz utrzymują deskę pod stopami podczas ataku i powrotu do jazdy.
-- **Zestaw testowy w solo.** Shift+K już nie dodaje sprzętu. Ukryty zestaw zawiera 101 przedmiotów, w tym wszystkie warianty desek, ubrań i kolorów farby. Przedmioty testowe ważą 0 kg tylko w plecaku z zestawu. Po wyjęciu odzyskują zwykłą wagę.
+- **Deska w dłoni (solo).** Krótkie K wyjmuje deskę z plecaka lub ekwipunku i ją chowa. Przytrzymaj K i puść, żeby wejść na deskę, a z rozbiegu na nią wskoczyć. K podczas jazdy zatrzymuje i podnosi deskę. Doszło osiem animacji. Od poziomu 4 postać podbija deskę stopą, ale do poziomu 6 może ją upuścić.
+- **Deska jako broń.** Z deską w ręce celuj i naciśnij LPM. Uderzenia zużywają blat.
+- **Nowe tekstury ubrań.** Bluzy, longsleeve’y i jeansy OLOS i HASZER mają sprane kolory, przetarcia i wyblakłe nadruki, bliższe ubraniom z gry.
+- **Graffiti Writer i Olos Tecco magazin.** Nowa cecha i umiejętność Graffiti 0–10. Każdy poziom zmniejsza zużycie farby o 2,5%. Pięć numerów magazynu przyspiesza naukę. Działa w solo i multiplayerze.
+- **Sklep HASZER i skatepark w West Point (solo).** Włącz je w ustawieniach piaskownicy OLOS Skate i zacznij nowy zapis. Stoją przy Main St i 9th St. Rampy i poręcze są na razie przeszkodami, nie da się po nich jeździć.
+- **Muzyka, prototyp (solo).** Walkman OLOS, boombox HASZER i kaseta z bitem testowym. Na razie dostaniesz je tylko w zestawie testowym, pod Shift+K i 0. Walkman wymaga słuchawek.
 
-Nowe przedmioty mogą pojawić się przy kolejnym losowaniu zawartości pojemników. Jazdę i animacje zamachów sprawdziliśmy w solo. Synchronizacja nowych animacji i zombie skaterów w multiplayerze wymaga jeszcze testów.
+Złożone deski ze starszych zapisów zmienią się na nowy typ przy pierwszym wyjęciu klawiszem K. Zachowają części i stan. Wczytania starszego zapisu i obrażeń zadawanych deską zombie jeszcze nie sprawdziliśmy w grze.
 
 [Wcześniejsze wydania](https://github.com/Isegor/OlosSkate-Releases/releases)
 
