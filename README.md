@@ -2,15 +2,13 @@
 
 Mod do Project Zomboid Build 42.23.0. Jeździj na desce, składaj własny sprzęt, maluj graffiti i szukaj magazynów Haszer i Olos Tecco.
 
-## Co nowego w wersji 0.9.0
+## Co nowego w wersji 0.9.1
 
-- **MAXI RAMP w West Point (solo).** Przy Main St i 9th St znajdziesz sklep z czerwonej cegły z muralami, wystawą desek, ladą i częściami. W nowym świecie włącz sklep i skatepark w opcjach piaskownicy OLOS Skate.
-- **Halfpipe i nowe animacje.** Z deską przy drabinie naciśnij E. Podjedź do czerwonej krawędzi i przytrzymaj W, żeby dostawić przednią stopę i zjechać. Wcześniejsze puszczenie W przerywa start.
-- **Rampy i grind.** Na obie mniejsze rampy najedź od południa. Jedna wybija do przodu, druga zawraca. Na poręcz i box wjedź wzdłuż przeszkody. Skręt lub hamowanie przerywa grind.
-- **Kickturn.** Podczas jazdy puść A i D, przytrzymaj spację i naciśnij A albo D. Deska unosi przód i skręca o 90° na tylnych truckach.
-- **Graffiti na oknach.** Po wybiciu szyby znika malunek z całego segmentu okiennego. Sąsiednie segmenty zachowują farbę.
+- **West Point w solo i multiplayer.** Podejdź do skrzyżowania Main St i 9th St (X=11369, Y=6914). Sklep MAXI RAMP i skatepark powstają domyślnie po załadowaniu okolicy. Tuż po uruchomieniu serwera poczekaj na miejscu około 40 sekund. Mod pomija zajętą działkę.
+- **Zestaw na serwerze.** Na piechotę przytrzymaj Shift+K i naciśnij 0 z górnego rzędu. Raz na konto w danym świecie otrzymasz plecak ze 112 przedmiotami. Załóż plecak i naciśnij K, żeby jechać. Kolejne K kończy jazdę.
+- **Fizyka deski.** Każde koło sprawdza nachylenie podłoża. Rozpęd i kąt najazdu decydują o wylocie. Gdy zabraknie prędkości, możesz zjechać tyłem. Aby pompować, przytrzymaj spację na zjeździe i puść przy wypłaszczeniu bez gestu triku.
 
-Skatepark jest prototypem solo. Wysokość rampy odwzorowują animacje. Piesi i zombie mogą przechodzić przez przeszkody. Przed aktualizacją starszego świata zrób kopię zapisu.
+Przed aktualizacją zrób kopię zapisu. Zaktualizuj serwer i wszystkich graczy. W opcjach piaskownicy OLOS Skate możesz wyłączyć budowę (`WestPointPark`) lub zestawy na serwerze (`StarterKit`). Obie opcje są domyślnie włączone. Małe rampy, box i poręcz mają własne kolizje tylko dla deski.
 
 [Wcześniejsze wydania](https://github.com/Isegor/OlosSkate-Releases/releases)
 
